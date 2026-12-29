@@ -40,3 +40,9 @@ Problems with any part of Chek go to one place:
 [readchek/chek issues](https://github.com/readchek/chek/issues/new/choose).
 That covers the app, the web app, the server, the admin panel and extensions.
 No GitHub account? Write to [support@chek.page](mailto:support@chek.page).
+
+## Support Chek
+
+Chek is free and stays free. If you'd like to help keep it going, you can
+[sponsor it on GitHub](https://github.com/sponsors/devaryakjha). It's optional,
+and nothing in Chek depends on it.
